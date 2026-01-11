@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mystery Circuit</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <h1>Mystery Circuit</h1>
+
+  <div class="board" aria-label="LEDs and switches">
+    <!-- Column 1 -->
+    <div class="col">
+      <div class="led-label">1</div>
+      <div class="led led-pink" id="led0" aria-label="LED 1"></div>
+
+      <button class="sw" id="sw0" data-i="0" aria-pressed="false">
+        <div class="sw-label">A</div>
+        <div class="sw-state">OPEN</div>
+      </button>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="col">
+      <div class="led-label">2</div>
+      <div class="led led-blue" id="led1" aria-label="LED 2"></div>
+
+      <button class="sw" id="sw1" data-i="1" aria-pressed="false">
+        <div class="sw-label">B</div>
+        <div class="sw-state">OPEN</div>
+      </button>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="col">
+      <div class="led-label">3</div>
+      <div class="led led-green" id="led2" aria-label="LED 3"></div>
+
+      <button class="sw" id="sw2" data-i="2" aria-pressed="false">
+        <div class="sw-label">C</div>
+        <div class="sw-state">OPEN</div>
+      </button>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="col">
+      <div class="led-label">4</div>
+      <div class="led led-yellow" id="led3" aria-label="LED 4"></div>
+
+      <button class="sw" id="sw3" data-i="3" aria-pressed="false">
+        <div class="sw-label">D</div>
+        <div class="sw-state">OPEN</div>
+      </button>
+    </div>
+
+    <!-- Column 5 -->
+    <div class="col">
+      <div class="led-label">5</div>
+      <div class="led led-red" id="led4" aria-label="LED 5"></div>
+
+      <button class="sw" id="sw4" data-i="4" aria-pressed="false">
+        <div class="sw-label">E</div>
+        <div class="sw-state">OPEN</div>
+      </button>
+    </div>
+  </div>
+
+  <p class="hint">
+    Toggle switches A–E. Observe which LEDs light. Infer the hidden wiring.
+  </p>
+
+  <script src="app.js"></script>
+</body>
+</html>
